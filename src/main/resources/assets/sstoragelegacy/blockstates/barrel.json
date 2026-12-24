@@ -159,6 +159,34 @@
         "facing": "down",
         "flat_top": "false",
         "open": "false",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak",
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "flat_top": "false",
+        "open": "false",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar",
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "flat_top": "false",
+        "open": "false",
         "tint": "main|both"
       },
       "apply": {
@@ -317,6 +345,34 @@
       },
       "apply": {
         "model": "sstoragelegacy:barrel/wood_bamboo_open",
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "flat_top": "false",
+        "open": "true",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_open",
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "flat_top": "false",
+        "open": "true",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_open",
         "x": 180,
         "y": 180
       }
@@ -529,6 +585,34 @@
         "facing": "down",
         "flat_top": "true",
         "open": "false",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_flat",
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "flat_top": "true",
+        "open": "false",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_flat",
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "flat_top": "true",
+        "open": "false",
         "tint": "main|both"
       },
       "apply": {
@@ -687,6 +771,34 @@
       },
       "apply": {
         "model": "sstoragelegacy:barrel/wood_bamboo_open_flat",
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "flat_top": "true",
+        "open": "true",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_open_flat",
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "down",
+        "flat_top": "true",
+        "open": "true",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_open_flat",
         "x": 180,
         "y": 180
       }
@@ -899,6 +1011,34 @@
         "facing": "up",
         "flat_top": "false",
         "open": "false",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak",
+        "x": 0,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "flat_top": "false",
+        "open": "false",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar",
+        "x": 0,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "flat_top": "false",
+        "open": "false",
         "tint": "main|both"
       },
       "apply": {
@@ -1057,6 +1197,34 @@
       },
       "apply": {
         "model": "sstoragelegacy:barrel/wood_bamboo_open",
+        "x": 0,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "flat_top": "false",
+        "open": "true",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_open",
+        "x": 0,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "flat_top": "false",
+        "open": "true",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_open",
         "x": 0,
         "y": 180
       }
@@ -1269,6 +1437,34 @@
         "facing": "up",
         "flat_top": "true",
         "open": "false",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_flat",
+        "x": 0,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "flat_top": "true",
+        "open": "false",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_flat",
+        "x": 0,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "flat_top": "true",
+        "open": "false",
         "tint": "main|both"
       },
       "apply": {
@@ -1427,6 +1623,34 @@
       },
       "apply": {
         "model": "sstoragelegacy:barrel/wood_bamboo_open_flat",
+        "x": 0,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "flat_top": "true",
+        "open": "true",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_open_flat",
+        "x": 0,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "up",
+        "flat_top": "true",
+        "open": "true",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_open_flat",
         "x": 0,
         "y": 180
       }
@@ -1639,6 +1863,34 @@
         "facing": "north",
         "flat_top": "false",
         "open": "false",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flat_top": "false",
+        "open": "false",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flat_top": "false",
+        "open": "false",
         "tint": "main|both"
       },
       "apply": {
@@ -1797,6 +2049,34 @@
       },
       "apply": {
         "model": "sstoragelegacy:barrel/wood_bamboo_open",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flat_top": "false",
+        "open": "true",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_open",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flat_top": "false",
+        "open": "true",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_open",
         "x": 270,
         "y": 180
       }
@@ -2009,6 +2289,34 @@
         "facing": "north",
         "flat_top": "true",
         "open": "false",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_flat",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flat_top": "true",
+        "open": "false",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_flat",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flat_top": "true",
+        "open": "false",
         "tint": "main|both"
       },
       "apply": {
@@ -2167,6 +2475,34 @@
       },
       "apply": {
         "model": "sstoragelegacy:barrel/wood_bamboo_open_flat",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flat_top": "true",
+        "open": "true",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_open_flat",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "flat_top": "true",
+        "open": "true",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_open_flat",
         "x": 270,
         "y": 180
       }
@@ -2379,6 +2715,34 @@
         "facing": "south",
         "flat_top": "false",
         "open": "false",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak",
+        "x": 270,
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flat_top": "false",
+        "open": "false",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar",
+        "x": 270,
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flat_top": "false",
+        "open": "false",
         "tint": "main|both"
       },
       "apply": {
@@ -2537,6 +2901,34 @@
       },
       "apply": {
         "model": "sstoragelegacy:barrel/wood_bamboo_open",
+        "x": 270,
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flat_top": "false",
+        "open": "true",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_open",
+        "x": 270,
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flat_top": "false",
+        "open": "true",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_open",
         "x": 270,
         "y": 0
       }
@@ -2749,6 +3141,34 @@
         "facing": "south",
         "flat_top": "true",
         "open": "false",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_flat",
+        "x": 270,
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flat_top": "true",
+        "open": "false",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_flat",
+        "x": 270,
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flat_top": "true",
+        "open": "false",
         "tint": "main|both"
       },
       "apply": {
@@ -2907,6 +3327,34 @@
       },
       "apply": {
         "model": "sstoragelegacy:barrel/wood_bamboo_open_flat",
+        "x": 270,
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flat_top": "true",
+        "open": "true",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_open_flat",
+        "x": 270,
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "flat_top": "true",
+        "open": "true",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_open_flat",
         "x": 270,
         "y": 0
       }
@@ -3119,6 +3567,34 @@
         "facing": "west",
         "flat_top": "false",
         "open": "false",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flat_top": "false",
+        "open": "false",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flat_top": "false",
+        "open": "false",
         "tint": "main|both"
       },
       "apply": {
@@ -3277,6 +3753,34 @@
       },
       "apply": {
         "model": "sstoragelegacy:barrel/wood_bamboo_open",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flat_top": "false",
+        "open": "true",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_open",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flat_top": "false",
+        "open": "true",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_open",
         "x": 270,
         "y": 90
       }
@@ -3489,6 +3993,34 @@
         "facing": "west",
         "flat_top": "true",
         "open": "false",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_flat",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flat_top": "true",
+        "open": "false",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_flat",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flat_top": "true",
+        "open": "false",
         "tint": "main|both"
       },
       "apply": {
@@ -3647,6 +4179,34 @@
       },
       "apply": {
         "model": "sstoragelegacy:barrel/wood_bamboo_open_flat",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flat_top": "true",
+        "open": "true",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_open_flat",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "flat_top": "true",
+        "open": "true",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_open_flat",
         "x": 270,
         "y": 90
       }
@@ -3859,6 +4419,34 @@
         "facing": "east",
         "flat_top": "false",
         "open": "false",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flat_top": "false",
+        "open": "false",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flat_top": "false",
+        "open": "false",
         "tint": "main|both"
       },
       "apply": {
@@ -4017,6 +4605,34 @@
       },
       "apply": {
         "model": "sstoragelegacy:barrel/wood_bamboo_open",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flat_top": "false",
+        "open": "true",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_open",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flat_top": "false",
+        "open": "true",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_open",
         "x": 270,
         "y": 270
       }
@@ -4229,6 +4845,34 @@
         "facing": "east",
         "flat_top": "true",
         "open": "false",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_flat",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flat_top": "true",
+        "open": "false",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_flat",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flat_top": "true",
+        "open": "false",
         "tint": "main|both"
       },
       "apply": {
@@ -4387,6 +5031,34 @@
       },
       "apply": {
         "model": "sstoragelegacy:barrel/wood_bamboo_open_flat",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flat_top": "true",
+        "open": "true",
+        "wood": "pale_oak",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_pale_oak_open_flat",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "flat_top": "true",
+        "open": "true",
+        "wood": "poplar",
+        "tint": "none|main|accent"
+      },
+      "apply": {
+        "model": "sstoragelegacy:barrel/wood_poplar_open_flat",
         "x": 270,
         "y": 270
       }

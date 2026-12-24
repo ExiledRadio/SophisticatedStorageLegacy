@@ -12,8 +12,8 @@ import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
 
 /**
- * The wood looks a wooden storage can have. Crimson, warped, mangrove, cherry and bamboo don't
- * exist in vanilla 1.12: they are listed and craftable only when a mod adds them (see
+ * The wood looks a wooden storage can have. Crimson, warped, mangrove, cherry, bamboo, pale oak and
+ * poplar don't exist in vanilla 1.12: they are listed and craftable only when a mod adds them (see
  * {@link MaterialCompat}).
  * Names match the original's lower-cased {@code woodType} NBT values, so stack NBT reads the same.
  */
@@ -28,7 +28,9 @@ public enum WoodType implements IStringSerializable {
     WARPED("warped", null, MaterialCompat.Material.WARPED),
     MANGROVE("mangrove", null, MaterialCompat.Material.MANGROVE),
     CHERRY("cherry", null, MaterialCompat.Material.CHERRY),
-    BAMBOO("bamboo", null, MaterialCompat.Material.BAMBOO);
+    BAMBOO("bamboo", null, MaterialCompat.Material.BAMBOO),
+    PALE_OAK("pale_oak", null, MaterialCompat.Material.PALE_OAK),
+    POPLAR("poplar", null, MaterialCompat.Material.POPLAR);
 
     /** What a storage without any saved wood type (and without both colours) looks like, as in the original. */
     public static final WoodType DEFAULT = ACACIA;

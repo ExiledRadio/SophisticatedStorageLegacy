@@ -236,6 +236,8 @@ wood_name.sstoragelegacy.warped=Warped
 wood_name.sstoragelegacy.mangrove=Mangrove
 wood_name.sstoragelegacy.cherry=Cherry
 wood_name.sstoragelegacy.bamboo=Bamboo
+wood_name.sstoragelegacy.pale_oak=Pale Oak
+wood_name.sstoragelegacy.poplar=Poplar
 
 # From the original 1.20: more stack upgrades and the infinity upgrades.
 item.sstoragelegacy.stack_upgrade_tier_5.name=Stack Upgrade Tier 5

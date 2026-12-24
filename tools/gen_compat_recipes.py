@@ -1,5 +1,5 @@
 """Writes the recipes of the compat tiers and woods (copper, netherite, crimson, warped, mangrove,
-cherry, bamboo).
+cherry, bamboo, pale oak, poplar).
 
 Usage:
     python -I tools/gen_compat_recipes.py <SophisticatedStorageLegacy dir>
@@ -75,7 +75,8 @@ def main():
     both["copper_to_netherite_tier_upgrade"] = {"type": "forge:ore_shapeless", "ingredients": [item("copper_to_diamond_tier_upgrade"), ore("ingotNetherite")],
                                                 "result": item("copper_to_netherite_tier_upgrade")}
     # ---- crimson / warped ----
-    for wood, cap in (("crimson", "Crimson"), ("warped", "Warped"), ("mangrove", "Mangrove"), ("cherry", "Cherry"), ("bamboo", "Bamboo")):
+    for wood, cap in (("crimson", "Crimson"), ("warped", "Warped"), ("mangrove", "Mangrove"), ("cherry", "Cherry"), ("bamboo", "Bamboo"),
+                      ("pale_oak", "PaleOak"), ("poplar", "Poplar")):
         w = recipes.setdefault(wood, {})
         planks, slab, torch = ore("plank" + cap), ore("slab" + cap), item("minecraft:redstone_torch")
         nbt = {"woodType": wood}

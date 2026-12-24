@@ -14,6 +14,9 @@ the non-flat one's, which uses the same textures, fills the gap. Then run the ge
 import json, os, shutil, sys
 ref118, ref120, out = sys.argv[1:4]
 NEW = ("mangrove", "cherry", "bamboo")
+# Our own woods (tools/recolor_wood_textures.py makes their textures): the original has none at the pins, so their
+# overrides are just the same texture file names with the wood's name in them.
+OWN = ("pale_oak", "poplar")
 rel = os.path.join("src", "main", "resources", "assets", "sophisticatedstorage", "models")
 src = os.path.join(ref118, rel)
 dst = os.path.join(out, rel)
@@ -47,5 +50,7 @@ for root, _, files in os.walk(dst):
                 alt = os.path.join(ref120, rel, r.replace("flat" + os.sep, ""))
                 d["wood_overrides"][w] = json.load(open(alt, encoding="utf-8"))["wood_overrides"][w]
                 print("filled", r, w, "from", alt); n += 1
+        for w in OWN:
+            d["wood_overrides"][w] = json.loads(json.dumps(d["wood_overrides"]["cherry"]).replace("cherry", w)); n += 1
         json.dump(d, open(p, "w", encoding="utf-8"), indent=4)
 print("injected", n, "same", same, "diff", diff)

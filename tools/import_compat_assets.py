@@ -14,6 +14,8 @@ import os
 import shutil
 import sys
 
+from PIL import Image
+
 OLD_NS = "sophisticatedstorage"
 NEW_NS = "sstoragelegacy"
 
@@ -58,7 +60,11 @@ def main():
         src = os.path.join(textures(root), rel)
         out = os.path.join(dst, "textures", rel)
         os.makedirs(os.path.dirname(out), exist_ok=True)
-        shutil.copy(src, out)
+        if root == ref120 and "_top" in rel:
+            # 1.20.x turned its barrel models and lid textures by 180 degrees; ours follow 1.18.x.
+            Image.open(src).transpose(Image.ROTATE_180).save(out)
+        else:
+            shutil.copy(src, out)
     for name in upgrades:
         path = os.path.join(dst, "models", "item", name + "_tier_upgrade.json")
         with open(path, "w", encoding="utf-8", newline="\n") as fh:

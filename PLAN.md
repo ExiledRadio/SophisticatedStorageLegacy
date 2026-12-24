@@ -260,3 +260,9 @@ From the original's 1.20.x branch at `a41c8065` (Storage) and `91ffbe1` (Core, `
 - **Barrel materials:** a block must be a full cube (or glass/`BlockBreakable`) as well as have a full bounding box, so stairs and plants with full selection boxes are out.
 - Dev commands: `woods`, `subitems <item>`, `materials <modid>` (log), `smith <base> <addition> [nbt]` (Nether Backport's table class by reflection).
 - Checked on the dev server, with and without the backports: detection, creative/JEI sub-items per wood and tier, every new recipe, placing and dropping new-wood storages, materials of each backport's blocks, smithing results. Client: loads to the menu with no model or texture errors. **Not checked:** how the new woods look in game.
+
+## Pale oak and poplar (1.2.0, 2026-12-24)
+
+- **Woods:** `WoodType.PALE_OAK/POPLAR`, gated on Core 1.3.0's `plankPaleOak`/`plankPoplar` (Tricky Trials Backport and Game Drops Backport add the planks and slabs). No upstream files: every version of the original with these woods is All Rights Reserved.
+- **Textures:** `tools/recolor_wood_textures.py` maps the grays of this repo's oak textures onto a palette per wood, as the original's own woods do. The merged reference gets the two woods' models from oak (`tools/merge_reference_models.py`).
+- **Lids:** the 1.20.x pin's barrel tops and limited fronts are turned 180 degrees against the 1.18 models used here, so mangrove, cherry and bamboo were upside down. `tools/import_compat_assets.py` turns them now.

@@ -95,6 +95,26 @@
           "bottom_trim": "sstoragelegacy:block/oak_barrel_bottom",
           "particle": "sstoragelegacy:block/oak_barrel_top"
         },
+        "pale_oak": {
+          "top": "sstoragelegacy:block/pale_oak_barrel_top",
+          "top_trim": "sstoragelegacy:block/pale_oak_barrel_top",
+          "top_inner_trim": "sstoragelegacy:block/pale_oak_barrel_top",
+          "side": "sstoragelegacy:block/pale_oak_barrel_side",
+          "side_trim": "sstoragelegacy:block/pale_oak_barrel_side",
+          "bottom": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "particle": "sstoragelegacy:block/pale_oak_barrel_top"
+        },
+        "poplar": {
+          "top": "sstoragelegacy:block/poplar_barrel_top",
+          "top_trim": "sstoragelegacy:block/poplar_barrel_top",
+          "top_inner_trim": "sstoragelegacy:block/poplar_barrel_top",
+          "side": "sstoragelegacy:block/poplar_barrel_side",
+          "side_trim": "sstoragelegacy:block/poplar_barrel_side",
+          "bottom": "sstoragelegacy:block/poplar_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/poplar_barrel_bottom",
+          "particle": "sstoragelegacy:block/poplar_barrel_top"
+        },
         "spruce": {
           "top": "sstoragelegacy:block/spruce_barrel_top",
           "top_trim": "sstoragelegacy:block/spruce_barrel_top",
@@ -211,6 +231,26 @@
           "bottom": "sstoragelegacy:block/oak_barrel_bottom",
           "bottom_trim": "sstoragelegacy:block/oak_barrel_bottom",
           "particle": "sstoragelegacy:block/oak_barrel_top"
+        },
+        "pale_oak": {
+          "top": "sstoragelegacy:block/pale_oak_barrel_top",
+          "top_trim": "sstoragelegacy:block/pale_oak_barrel_top",
+          "top_inner_trim": "sstoragelegacy:block/pale_oak_barrel_top",
+          "side": "sstoragelegacy:block/pale_oak_barrel_side",
+          "side_trim": "sstoragelegacy:block/pale_oak_barrel_side",
+          "bottom": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "particle": "sstoragelegacy:block/pale_oak_barrel_top"
+        },
+        "poplar": {
+          "top": "sstoragelegacy:block/poplar_barrel_top",
+          "top_trim": "sstoragelegacy:block/poplar_barrel_top",
+          "top_inner_trim": "sstoragelegacy:block/poplar_barrel_top",
+          "side": "sstoragelegacy:block/poplar_barrel_side",
+          "side_trim": "sstoragelegacy:block/poplar_barrel_side",
+          "bottom": "sstoragelegacy:block/poplar_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/poplar_barrel_bottom",
+          "particle": "sstoragelegacy:block/poplar_barrel_top"
         },
         "spruce": {
           "top": "sstoragelegacy:block/spruce_barrel_top",
@@ -331,6 +371,26 @@
           "bottom_trim": "sstoragelegacy:block/oak_barrel_bottom",
           "particle": "sstoragelegacy:block/limited_oak_barrel_1_top"
         },
+        "pale_oak": {
+          "top": "sstoragelegacy:block/limited_pale_oak_barrel_1_top",
+          "top_trim": "sstoragelegacy:block/limited_pale_oak_barrel_1_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_pale_oak_barrel_1_top",
+          "side": "sstoragelegacy:block/pale_oak_barrel_side",
+          "side_trim": "sstoragelegacy:block/pale_oak_barrel_side",
+          "bottom": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_pale_oak_barrel_1_top"
+        },
+        "poplar": {
+          "top": "sstoragelegacy:block/limited_poplar_barrel_1_top",
+          "top_trim": "sstoragelegacy:block/limited_poplar_barrel_1_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_poplar_barrel_1_top",
+          "side": "sstoragelegacy:block/poplar_barrel_side",
+          "side_trim": "sstoragelegacy:block/poplar_barrel_side",
+          "bottom": "sstoragelegacy:block/poplar_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/poplar_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_poplar_barrel_1_top"
+        },
         "spruce": {
           "top": "sstoragelegacy:block/limited_spruce_barrel_1_top",
           "top_trim": "sstoragelegacy:block/limited_spruce_barrel_1_top",
@@ -447,6 +507,26 @@
           "bottom": "sstoragelegacy:block/oak_barrel_bottom",
           "bottom_trim": "sstoragelegacy:block/oak_barrel_bottom",
           "particle": "sstoragelegacy:block/limited_oak_barrel_1_top"
+        },
+        "pale_oak": {
+          "top": "sstoragelegacy:block/limited_pale_oak_barrel_1_top",
+          "top_trim": "sstoragelegacy:block/limited_pale_oak_barrel_1_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_pale_oak_barrel_1_top",
+          "side": "sstoragelegacy:block/pale_oak_barrel_side",
+          "side_trim": "sstoragelegacy:block/pale_oak_barrel_side",
+          "bottom": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_pale_oak_barrel_1_top"
+        },
+        "poplar": {
+          "top": "sstoragelegacy:block/limited_poplar_barrel_1_top",
+          "top_trim": "sstoragelegacy:block/limited_poplar_barrel_1_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_poplar_barrel_1_top",
+          "side": "sstoragelegacy:block/poplar_barrel_side",
+          "side_trim": "sstoragelegacy:block/poplar_barrel_side",
+          "bottom": "sstoragelegacy:block/poplar_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/poplar_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_poplar_barrel_1_top"
         },
         "spruce": {
           "top": "sstoragelegacy:block/limited_spruce_barrel_1_top",
@@ -567,6 +647,26 @@
           "bottom_trim": "sstoragelegacy:block/oak_barrel_bottom",
           "particle": "sstoragelegacy:block/limited_oak_barrel_2_top"
         },
+        "pale_oak": {
+          "top": "sstoragelegacy:block/limited_pale_oak_barrel_2_top",
+          "top_trim": "sstoragelegacy:block/limited_pale_oak_barrel_2_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_pale_oak_barrel_2_top",
+          "side": "sstoragelegacy:block/pale_oak_barrel_side",
+          "side_trim": "sstoragelegacy:block/pale_oak_barrel_side",
+          "bottom": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_pale_oak_barrel_2_top"
+        },
+        "poplar": {
+          "top": "sstoragelegacy:block/limited_poplar_barrel_2_top",
+          "top_trim": "sstoragelegacy:block/limited_poplar_barrel_2_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_poplar_barrel_2_top",
+          "side": "sstoragelegacy:block/poplar_barrel_side",
+          "side_trim": "sstoragelegacy:block/poplar_barrel_side",
+          "bottom": "sstoragelegacy:block/poplar_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/poplar_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_poplar_barrel_2_top"
+        },
         "spruce": {
           "top": "sstoragelegacy:block/limited_spruce_barrel_2_top",
           "top_trim": "sstoragelegacy:block/limited_spruce_barrel_2_top",
@@ -683,6 +783,26 @@
           "bottom": "sstoragelegacy:block/oak_barrel_bottom",
           "bottom_trim": "sstoragelegacy:block/oak_barrel_bottom",
           "particle": "sstoragelegacy:block/limited_oak_barrel_2_top"
+        },
+        "pale_oak": {
+          "top": "sstoragelegacy:block/limited_pale_oak_barrel_2_top",
+          "top_trim": "sstoragelegacy:block/limited_pale_oak_barrel_2_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_pale_oak_barrel_2_top",
+          "side": "sstoragelegacy:block/pale_oak_barrel_side",
+          "side_trim": "sstoragelegacy:block/pale_oak_barrel_side",
+          "bottom": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_pale_oak_barrel_2_top"
+        },
+        "poplar": {
+          "top": "sstoragelegacy:block/limited_poplar_barrel_2_top",
+          "top_trim": "sstoragelegacy:block/limited_poplar_barrel_2_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_poplar_barrel_2_top",
+          "side": "sstoragelegacy:block/poplar_barrel_side",
+          "side_trim": "sstoragelegacy:block/poplar_barrel_side",
+          "bottom": "sstoragelegacy:block/poplar_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/poplar_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_poplar_barrel_2_top"
         },
         "spruce": {
           "top": "sstoragelegacy:block/limited_spruce_barrel_2_top",
@@ -803,6 +923,26 @@
           "bottom_trim": "sstoragelegacy:block/oak_barrel_bottom",
           "particle": "sstoragelegacy:block/limited_oak_barrel_3_top"
         },
+        "pale_oak": {
+          "top": "sstoragelegacy:block/limited_pale_oak_barrel_3_top",
+          "top_trim": "sstoragelegacy:block/limited_pale_oak_barrel_3_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_pale_oak_barrel_3_top",
+          "side": "sstoragelegacy:block/pale_oak_barrel_side",
+          "side_trim": "sstoragelegacy:block/pale_oak_barrel_side",
+          "bottom": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_pale_oak_barrel_3_top"
+        },
+        "poplar": {
+          "top": "sstoragelegacy:block/limited_poplar_barrel_3_top",
+          "top_trim": "sstoragelegacy:block/limited_poplar_barrel_3_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_poplar_barrel_3_top",
+          "side": "sstoragelegacy:block/poplar_barrel_side",
+          "side_trim": "sstoragelegacy:block/poplar_barrel_side",
+          "bottom": "sstoragelegacy:block/poplar_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/poplar_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_poplar_barrel_3_top"
+        },
         "spruce": {
           "top": "sstoragelegacy:block/limited_spruce_barrel_3_top",
           "top_trim": "sstoragelegacy:block/limited_spruce_barrel_3_top",
@@ -919,6 +1059,26 @@
           "bottom": "sstoragelegacy:block/oak_barrel_bottom",
           "bottom_trim": "sstoragelegacy:block/oak_barrel_bottom",
           "particle": "sstoragelegacy:block/limited_oak_barrel_3_top"
+        },
+        "pale_oak": {
+          "top": "sstoragelegacy:block/limited_pale_oak_barrel_3_top",
+          "top_trim": "sstoragelegacy:block/limited_pale_oak_barrel_3_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_pale_oak_barrel_3_top",
+          "side": "sstoragelegacy:block/pale_oak_barrel_side",
+          "side_trim": "sstoragelegacy:block/pale_oak_barrel_side",
+          "bottom": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_pale_oak_barrel_3_top"
+        },
+        "poplar": {
+          "top": "sstoragelegacy:block/limited_poplar_barrel_3_top",
+          "top_trim": "sstoragelegacy:block/limited_poplar_barrel_3_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_poplar_barrel_3_top",
+          "side": "sstoragelegacy:block/poplar_barrel_side",
+          "side_trim": "sstoragelegacy:block/poplar_barrel_side",
+          "bottom": "sstoragelegacy:block/poplar_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/poplar_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_poplar_barrel_3_top"
         },
         "spruce": {
           "top": "sstoragelegacy:block/limited_spruce_barrel_3_top",
@@ -1039,6 +1199,26 @@
           "bottom_trim": "sstoragelegacy:block/oak_barrel_bottom",
           "particle": "sstoragelegacy:block/limited_oak_barrel_4_top"
         },
+        "pale_oak": {
+          "top": "sstoragelegacy:block/limited_pale_oak_barrel_4_top",
+          "top_trim": "sstoragelegacy:block/limited_pale_oak_barrel_4_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_pale_oak_barrel_4_top",
+          "side": "sstoragelegacy:block/pale_oak_barrel_side",
+          "side_trim": "sstoragelegacy:block/pale_oak_barrel_side",
+          "bottom": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_pale_oak_barrel_4_top"
+        },
+        "poplar": {
+          "top": "sstoragelegacy:block/limited_poplar_barrel_4_top",
+          "top_trim": "sstoragelegacy:block/limited_poplar_barrel_4_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_poplar_barrel_4_top",
+          "side": "sstoragelegacy:block/poplar_barrel_side",
+          "side_trim": "sstoragelegacy:block/poplar_barrel_side",
+          "bottom": "sstoragelegacy:block/poplar_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/poplar_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_poplar_barrel_4_top"
+        },
         "spruce": {
           "top": "sstoragelegacy:block/limited_spruce_barrel_4_top",
           "top_trim": "sstoragelegacy:block/limited_spruce_barrel_4_top",
@@ -1155,6 +1335,26 @@
           "bottom": "sstoragelegacy:block/oak_barrel_bottom",
           "bottom_trim": "sstoragelegacy:block/oak_barrel_bottom",
           "particle": "sstoragelegacy:block/limited_oak_barrel_4_top"
+        },
+        "pale_oak": {
+          "top": "sstoragelegacy:block/limited_pale_oak_barrel_4_top",
+          "top_trim": "sstoragelegacy:block/limited_pale_oak_barrel_4_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_pale_oak_barrel_4_top",
+          "side": "sstoragelegacy:block/pale_oak_barrel_side",
+          "side_trim": "sstoragelegacy:block/pale_oak_barrel_side",
+          "bottom": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/pale_oak_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_pale_oak_barrel_4_top"
+        },
+        "poplar": {
+          "top": "sstoragelegacy:block/limited_poplar_barrel_4_top",
+          "top_trim": "sstoragelegacy:block/limited_poplar_barrel_4_top",
+          "top_inner_trim": "sstoragelegacy:block/limited_poplar_barrel_4_top",
+          "side": "sstoragelegacy:block/poplar_barrel_side",
+          "side_trim": "sstoragelegacy:block/poplar_barrel_side",
+          "bottom": "sstoragelegacy:block/poplar_barrel_bottom",
+          "bottom_trim": "sstoragelegacy:block/poplar_barrel_bottom",
+          "particle": "sstoragelegacy:block/limited_poplar_barrel_4_top"
         },
         "spruce": {
           "top": "sstoragelegacy:block/limited_spruce_barrel_4_top",

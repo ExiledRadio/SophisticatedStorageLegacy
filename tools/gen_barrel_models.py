@@ -35,7 +35,7 @@ import sys
 OLD_NS = "sophisticatedstorage"
 NEW_NS = "sstoragelegacy"
 
-WOODS = ("oak", "spruce", "birch", "jungle", "acacia", "dark_oak", "crimson", "warped", "mangrove", "cherry", "bamboo")
+WOODS = ("oak", "spruce", "birch", "jungle", "acacia", "dark_oak", "crimson", "warped", "mangrove", "cherry", "bamboo", "pale_oak", "poplar")
 TINTS = ("none", "main", "accent", "both")
 TINT_INDEX = {1000: 0, 1001: 1}
 # Tiers above wood, with the texture prefix of their corner overlay ("sophisticatedstorage:" is

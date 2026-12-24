@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 (2026-12-24)
+
+**Requires Sophisticated Core Legacy 1.3.0 or later.**
+
+- **Pale oak and poplar** barrels, limited barrels, chests and double chests. They show up when a mod adds those planks, like Tricky Trials Backport and Game Drops Backport.
+- Fixed upside-down lids on mangrove, cherry and bamboo barrels.
+
 ## 1.1.1 (2026-11-17)
 
 - Fixed netherite storages made on Trails & Tales Backport's smithing table (and shift-clicked off Nether Update Backport's) keeping a leftover tag and, for shulker boxes and packed storages, the diamond tier's slots. They now grow to the netherite tier on their first tick in your inventory or when placed.
