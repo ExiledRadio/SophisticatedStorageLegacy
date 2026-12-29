@@ -31,8 +31,6 @@ the original mod.
 - Compacting upgrades also compact the items in `upgrades.alwaysCompactedItems` (NoTreePunching's rocks by default), which no recipe crafts back.
 - Shulker boxes' "container items" option counts items that carry an inventory (1.12 has no such item flag).
 
-See [PLAN.md](PLAN.md) for the full porting plan.
-
 ## Building
 
 ```

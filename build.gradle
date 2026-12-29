@@ -83,7 +83,7 @@ dependencies {
 	compileOnly name: 'jei_1.12.2-4.16.1.1012'
 	// Sophisticated Core Legacy, a hard dependency from Phase S2 on (GUI background now, the
 	// storage wrapper and upgrades in S3). The MCP-named dev jar, put in deps/ by Core's
-	// copyToDependents task; not deobfCompile, see Core's PLAN.md.
+	// copyToDependents task; not deobfCompile.
 	compile name: "SophisticatedCoreLegacy-${core_version}-dev"
 	// Core's containers carry Inventory Tweaks' @IgnoreContainer; javac needs to see it.
 	compileOnly name: 'invtweaks-api-1.64'
